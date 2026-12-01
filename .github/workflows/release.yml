@@ -17,7 +17,7 @@ jobs:
       contents: write
       id-token: write
       attestations: write
-    uses: pirlruc/pydevops/.github/workflows/python-release.yml@1ebe447374d2fb655ee35eff578117be0c110865 # 3.10.1
+    uses: pirlruc/pydevops/.github/workflows/python-release.yml@8b0d7d083c04057c9bc04d3f93db44561925fe59 # 3.11.3
     with:
       python_version: "3.13"
       working_directory: .
